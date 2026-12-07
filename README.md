@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Mufina Noorin 👋
 
-<!--
-**mufi786/mufi786** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### MCA Student | Aspiring Data Analyst
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+- 🎓 Master of Computer Applications (MCA) Student
+- 💻 Interested in Software Development and Data Analytics
+- 🌱 Currently learning and improving my technical skills
+- 🎯 Looking forward to learning new technologies
+
+## Technical Skills
+- Java
+- MySQL
+- HTML
+
+## Career Interest
+- Data Analytics
+- Software Development
+
+## GitHub
+Thank you for visiting my profile!
